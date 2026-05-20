@@ -1,0 +1,22 @@
+.App {
+  text-align: center;
+}
+.App h1 {
+  font-size: 8.5rem;
+  color: #861d1d;
+}
+.App p {
+  font-size: 6rem;
+  color: #3a0808;
+}
+body {
+  background-color: rgb(209, 134, 36);
+}
+.member-link {
+  font-size: 3rem;
+  color: #000000;
+  font-weight: bold;
+  float: right;
+  margin-right: 50px;
+  margin-top: -450px;
+}
